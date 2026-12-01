@@ -876,3 +876,189 @@ section[id] { scroll-margin-top: 88px; }
   .strip-track { animation: none; }
   .shot img, .card, .hq, .wa-float { transition: none; }
 }
+
+/* ==========================================
+   EFEITO "CARTOON" / ENGRAXADO
+   ========================================== */
+
+/* ENGROSAR BORDAS PRINCIPAIS */
+.card, .pack, .hq, .brand-card, .shot, .about-img, .about-badge, .wa-float {
+  border-width: 2px !important;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+/* EFEITO DE VISUAL "GORDO" / 3D NO TEXTO */
+h1, h2, h3, .kicker, .pack-meta, .price small, .eyebrow {
+  text-shadow:
+    3px 3px 0px rgba(0,0,0,0.5),
+   -3px -3px 0px rgba(0,0,0,0.5),
+    3px -3px 0px rgba(0,0,0,0.5),
+   -3px 3px 0px rgba(0,0,0,0.5);
+  font-weight: 900;
+}
+
+/* ENGROSAR BOTÕES */
+.btn, .btn-primary, .btn-ghost, .btn-blue, .btn-block {
+  border-width: 2px !important;
+  padding: 0.9rem 1.5rem !important;
+}
+
+/* ENGEFEITAR SOMBAS PROJETADAS */
+.section, .section-alt, .section-deep, .hero, .about, .cta, .footer {
+  box-shadow:
+    0 6px 12px rgba(0,0,0,0.5),
+    0 0 0 3px rgba(245,197,24,0.15) inset;
+  transition: box-shadow 0.3s ease;
+}
+
+.section:hover, .about:hover, .cta:hover {
+  box-shadow:
+    0 8px 16px rgba(0,0,0,0.6),
+    0 0 0 4px rgba(245,197,24,0.2) inset;
+}
+
+/* ENGRAXAR ESTIQUES E ÍCONES */
+.sticker, .brand-card figcaption, .shot figcaption, .hq-body, .wa-float {
+  border-width: 2px !important;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.4);
+}
+
+/* EFEITO NO PAINEL DE DIVULGAÇÃO (se aplicável) */
+.card, .btn, .btn-mini, .btn-copy {
+  border-width: 2px !important;
+}
+
+/* HOVER EFEITOS MAIS MARKED */
+.card:hover, .btn:hover, .btn-primary:hover, .btn-ghost:hover, .btn-blue:hover {
+  transform: scale(1.02);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.5);
+}
+
+/* ENGRAXAR AS BORDAS DO GALLERY */
+.gallery .shot, .gallery .shot img {
+  border-width: 2px;
+}
+
+/* RESPONSIVO - engraxado mantém em telas menores */
+@media (max-width: 960px) {
+  .card, .pack, .hq, .brand-card {
+    border-width: 1.5px !important;
+  }
+}
+
+/* ========================================== */
+
+/* ==========================================
+   ESTILO COMIC BOOK / CHARGE
+   ========================================== */
+
+/* SUBSTITUIR FONTES: Bangers para títulos, Inter para corpo */
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Bangers&family=Inter:wght@400;500;600&display=swap');
+
+/* TÍTULOS USAM A FONT BANGERS (estilo charge) */
+.h1, h1, .display-1 {
+  font-family: "Bangers", sans-serif !important;
+  font-size: calc(1.5rem + 3vw) !important;
+}
+
+/* TEXTOS CORPORAIS USAM INTER */
+body, p, .lead, .kicker, .muted, small, .footer-inner a {
+  font-family: "Inter", sans-serif !important;
+}
+
+/* RESETAR PESOS DA FONT */
+.Bricolage-Grotesque, .font-display {
+  font-family: "Bricolage Grotesque", sans-serif !important;
+}
+
+/* EFEITO CHARGE NOS TÍTULOS */
+.title-charge {
+  font-family: "Bangers", sans-serif !important;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  background: linear-gradient(180deg, #fff 0%, #fffdff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-shadow: 2px 2px 0px #000, -2px -2px 0px #000;
+}
+
+/* NOS HEADINGS DO SITE */
+h1.title-charge {
+  font-size: 3rem;
+  line-height: 1.2;
+}
+
+/* Mantendo Inter para subtítulos e body */
+h2, h3, .section-head p {
+  font-family: "Inter", sans-serif !important;
+  font-weight: 600;
+}
+
+/* ==========================================
+   ESTILO DE CHARGE COMPLETO
+   ========================================== */
+
+/* Quadros de charge */
+.charge-frame {
+  border: 4px solid #fff;
+  box-shadow: 6px 6px 0px #000, -6px -6px 0px #000;
+  background: #fff;
+  padding: 1rem;
+  margin: 1rem 0;
+}
+
+/* Balões de fala style */
+.speech-bubble {
+  position: relative;
+  background: #fff;
+  border: 2px solid #000;
+  border-radius: 0px; /* sem cantos arredondados - estilo charge antigo */
+  padding: 1rem 1.5rem;
+  max-width: 80%;
+  margin: 1rem auto;
+}
+
+/* Setinha do balão */
+.speech-bubble::after {
+  content: "";
+  position: absolute;
+  bottom: -12px;
+  left: 20px;
+  border-style: solid;
+  border-width: 12px 12px 0;
+  border-color: #fff transparent;
+  display: block;
+  width: 0;
+}
+
+/* Cores de charge */
+.charge-colors .kicker { color: #f5c518 !important; } /* canola yellow */
+.charge-colors h1 { color: #0b1a2b !important; } /* navy */
+.charge-colors p { color: #eaf1fa !important; } /* texto claro */
+
+/* Botões estilo charge */
+.btn-charge {
+  background: #f5c518;
+  color: #0b1a2b;
+  border: 3px solid #000;
+  padding: 0.8rem 1.5rem;
+  font-family: "Bangers", sans-serif !important;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+/* Ícones estilo charge */
+.charge-icon {
+  width: 40px;
+  height: 40px;
+  background: #f5c518;
+  clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+}
+
+/* Seção de charge */
+.charge-section {
+  background: linear-gradient(135deg, #0b1a2b 0%, #122a42 100%);
+  padding: 3rem 1rem;
+  border-top: 4px solid #f5c518;
+}
