@@ -164,3 +164,54 @@ if (ano) ano.textContent = new Date().getFullYear();
 
   atualizarBotao();
 })();
+
+// ---------------------------------------------------------------
+// Zoom de imagem (abre ampliada no centro da tela)
+// ---------------------------------------------------------------
+(() => {
+  const box = document.getElementById('lightbox');
+  const img = document.getElementById('lightbox-img');
+  if (!box || !img) return;
+
+  const botaoFechar = box.querySelector('.lightbox-close');
+  const seletor = '.shot img, .brand-card img, .hq img, .about-photo, .live-grid img';
+  let ultimoFoco = null;
+
+  const abrir = (origem) => {
+    ultimoFoco = document.activeElement;
+    img.src = origem.currentSrc || origem.src;
+    img.alt = origem.alt || '';
+    box.hidden = false;
+    requestAnimationFrame(() => box.classList.add('aberto'));
+    document.body.style.overflow = 'hidden';
+    botaoFechar.focus();
+  };
+
+  const fechar = () => {
+    box.classList.remove('aberto');
+    document.body.style.overflow = '';
+    window.setTimeout(() => {
+      box.hidden = true;
+      img.removeAttribute('src');
+    }, 200);
+    if (ultimoFoco && ultimoFoco.focus) ultimoFoco.focus();
+  };
+
+  document.addEventListener('click', (e) => {
+    if (!e.target.closest) return;
+    const alvo = e.target.closest(seletor);
+    if (!alvo) return;
+    e.preventDefault();
+    abrir(alvo);
+  });
+
+  box.addEventListener('click', (e) => {
+    if (e.target === box) fechar();
+  });
+
+  botaoFechar.addEventListener('click', fechar);
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && !box.hidden) fechar();
+  });
+})();
