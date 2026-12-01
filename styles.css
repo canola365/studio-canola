@@ -159,7 +159,7 @@ a { color: inherit; }
 
 .hero-grid {
   display: grid;
-  grid-template-columns: 1.05fr 0.95fr;
+  grid-template-columns: 0.95fr 1.15fr;
   gap: clamp(2rem, 5vw, 4rem);
   align-items: center;
 }
@@ -187,8 +187,8 @@ h1 {
   font-family: var(--font-display);
   font-weight: 800;
   font-size: clamp(2.5rem, 6.2vw, 4.5rem);
-  line-height: 0.98;
-  letter-spacing: -0.04em;
+  line-height: 1.12;
+  letter-spacing: 0.01em;
   margin: 0 0 1.3rem;
 }
 
@@ -234,10 +234,8 @@ h1 em {
   position: relative;
   z-index: 1;
   margin: 0;
-  border-radius: 26px;
-  overflow: hidden;
-  border: 1px solid var(--line);
-  box-shadow: 0 30px 60px -30px rgba(18, 16, 14, 0.45);
+  border: none;
+  box-shadow: none;
   transform: rotate(-2deg);
   background: transparent;
 }
@@ -247,25 +245,6 @@ h1 em {
   width: 100%;
   height: auto;
   padding: 0;
-}
-
-.sticker {
-  position: absolute;
-  z-index: 2;
-  left: 7rem;           /* aumentado de 1rem para 3rem */
-  top: 1.5rem;        /* levemente mais baixo */
-  background: var(--canola);
-  color: #0b1a2b;
-  font-family: var(--font-display);
-  font-weight: 800;
-  font-size: 0.82rem;
-  line-height: 1.15;
-  padding: 0.65rem 0.8rem;
-  border-radius: 14px; border: 1px solid var(--line);
-  transform: rotate(6deg);
-  text-align: center;
-  box-shadow: 0 10px 24px -12px rgba(0, 0, 0, 0.6);
-  white-space: nowrap;
 }
 
 /* ---------- Faixa ---------- */
@@ -924,7 +903,7 @@ h1, h2, h3, .kicker, .pack-meta, .price small, .eyebrow {
 }
 
 /* ENGRAXAR ESTIQUES E ÍCONES */
-.sticker, .brand-card figcaption, .shot figcaption, .hq-body, .wa-float {
+.brand-card figcaption, .shot figcaption, .hq-body, .wa-float {
   border-width: 2px !important;
   box-shadow: 0 4px 6px rgba(0,0,0,0.4);
 }
