@@ -58,7 +58,7 @@ a { color: inherit; }
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
-  min-height: 80px;
+  min-height: 88px;
 }
 
 .brand {
@@ -69,10 +69,10 @@ a { color: inherit; }
 
 .brand-logo {
   display: block;
-  height: 62px;
+  height: 64px;
   width: auto;
-  padding: 4px 10px;
-  background: #fff;
+  padding: 5px 12px;
+  background: #fffdf7;
   border-radius: 12px;
 }
 
@@ -1042,4 +1042,59 @@ h2, h3, .section-head p {
   background: linear-gradient(135deg, #0b1a2b 0%, #122a42 100%);
   padding: 3rem 1rem;
   border-top: 4px solid #f5c518;
+}
+
+/* ==========================================
+   IMAGENS SEM CONTORNO
+   ========================================== */
+.live-grid figure,
+.shot,
+.brand-card,
+.hq,
+.about-photo,
+.about-badge {
+  border: none !important;
+}
+
+.shot,
+.brand-card,
+.hq,
+.live-grid figure,
+.about-photo {
+  box-shadow: none !important;
+}
+
+/* ==========================================
+   BOTÃO DE SOM (rodapé)
+   ========================================== */
+.som-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: var(--ink);
+  font-family: "Inter", sans-serif;
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.4rem 0.75rem;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: border-color 0.2s, color 0.2s, background 0.2s;
+}
+
+.som-toggle:hover,
+.som-toggle:focus-visible {
+  border-color: var(--canola);
+  color: var(--canola);
+  outline: none;
+}
+
+.som-toggle[aria-pressed="false"] {
+  opacity: 0.6;
+}
+
+.som-toggle .som-ico {
+  font-size: 0.9rem;
+  line-height: 1;
 }

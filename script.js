@@ -63,3 +63,104 @@ if (reduceMotion || !('IntersectionObserver' in window)) {
 // Ano no rodapé
 const ano = document.getElementById('ano');
 if (ano) ano.textContent = new Date().getFullYear();
+
+// ---------------------------------------------------------------
+// Som discreto de interface (hover e clique)
+// ---------------------------------------------------------------
+(() => {
+  const CHAVE = 'studio-canola-som';
+  const botao = document.getElementById('som-toggle');
+  const lerPref = () => {
+    try { return localStorage.getItem(CHAVE); } catch (e) { return null; }
+  };
+  const salvarPref = (valor) => {
+    try { localStorage.setItem(CHAVE, valor); } catch (e) { /* ignora */ }
+  };
+  let ligado = lerPref() !== 'off';
+  let ctx = null;
+  let ultimoHover = 0;
+
+  const audioCtx = () => {
+    if (!ctx) {
+      const AC = window.AudioContext || window.webkitAudioContext;
+      if (!AC) return null;
+      ctx = new AC();
+    }
+    if (ctx.state === 'suspended') ctx.resume().catch(() => {});
+    return ctx;
+  };
+
+  const tom = (freq, duracao, volume, tipo = 'sine', atraso = 0) => {
+    const c = audioCtx();
+    if (!c) return;
+    const t0 = c.currentTime + atraso;
+    const osc = c.createOscillator();
+    const ganho = c.createGain();
+    osc.type = tipo;
+    osc.frequency.setValueAtTime(freq, t0);
+    ganho.gain.setValueAtTime(0.0001, t0);
+    ganho.gain.linearRampToValueAtTime(volume, t0 + 0.008);
+    ganho.gain.exponentialRampToValueAtTime(0.0001, t0 + duracao);
+    osc.connect(ganho).connect(c.destination);
+    osc.start(t0);
+    osc.stop(t0 + duracao + 0.02);
+  };
+
+  const hoverSom = () => {
+    if (!ligado) return;
+    const agora = performance.now();
+    if (agora - ultimoHover < 90) return;
+    ultimoHover = agora;
+    tom(1240, 0.045, 0.016, 'sine');
+  };
+
+  const clickSom = () => {
+    if (!ligado) return;
+    tom(560, 0.06, 0.028, 'triangle');
+    tom(840, 0.08, 0.018, 'sine', 0.035);
+  };
+
+  const alvoHover = 'a, button, .card, .pack, .brand-card, .shot, .hq, .wa-float';
+  const alvoClick = 'a, button, .card, .pack, .brand-card, .shot, .hq, .wa-float, .menu-btn';
+
+  document.addEventListener(
+    'mouseover',
+    (e) => {
+      if (e.target.closest && e.target.closest(alvoHover)) hoverSom();
+    },
+    { passive: true }
+  );
+
+  document.addEventListener('click', (e) => {
+    if (!e.target.closest) return;
+    if (e.target.closest('#som-toggle')) return;
+    if (e.target.closest(alvoClick)) clickSom();
+  });
+
+  // Desbloqueia o áudio no primeiro gesto do usuário (política dos navegadores)
+  const desbloquear = () => {
+    audioCtx();
+    window.removeEventListener('pointerdown', desbloquear);
+    window.removeEventListener('keydown', desbloquear);
+  };
+  window.addEventListener('pointerdown', desbloquear, { once: true });
+  window.addEventListener('keydown', desbloquear, { once: true });
+
+  const atualizarBotao = () => {
+    if (!botao) return;
+    botao.setAttribute('aria-pressed', String(ligado));
+    botao.querySelector('.som-label').textContent = ligado ? 'Som ligado' : 'Som desligado';
+    botao.querySelector('.som-ico').textContent = ligado ? '🔊' : '🔇';
+  };
+
+  if (botao) {
+    botao.addEventListener('click', () => {
+      ligado = !ligado;
+      salvarPref(ligado ? 'on' : 'off');
+      atualizarBotao();
+      if (ligado) clickSom();
+    });
+  }
+
+  atualizarBotao();
+})();
