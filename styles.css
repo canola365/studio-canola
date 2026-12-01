@@ -239,11 +239,15 @@ h1 em {
   border: 1px solid var(--line);
   box-shadow: 0 30px 60px -30px rgba(18, 16, 14, 0.45);
   transform: rotate(-2deg);
-  background: #231f20;
+  background: transparent;
 }
 
-.hero-frame img { aspect-ratio: 5 / 3; object-fit: contain; width: 100%;
-  padding: 1.5rem; }
+.hero-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+  padding: 0;
+}
 
 .sticker {
   position: absolute;
