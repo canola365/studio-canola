@@ -1,12 +1,12 @@
 :root {
   --ink: #eaf1fa;
-  --paper: #0b1a2b;
-  --paper-2: #0e2135;
-  --surface: #122a42;
-  --deep: #061120;
+  --paper: #1565c0;
+  --paper-2: #1a5f8e;
+  --surface: #1e73e8;
+  --deep: #1a237e;
   --canola: #f5c518;
   --accent: #f5c518;
-  --muted: #a2b3c8;
+  --muted: #c8e1ff;
   --line: rgba(255, 255, 255, 0.13);
   --radius: 18px;
   --max: 1120px;
@@ -105,7 +105,7 @@ a { color: inherit; }
   height: 44px;
   padding: 0;
   background: none;
-  border: 2px solid var(--line);
+  border: 1px solid var(--line);
   border-radius: 12px;
   cursor: pointer;
 }
@@ -220,6 +220,7 @@ h1 em {
   top: 0;
   left: 0;
   width: 100%;
+  padding: 1rem;
   height: 100%;
   aspect-ratio: 1;
   background: radial-gradient(circle at 40% 40%, #1d3f63, #0b1a2b 68%);
@@ -235,13 +236,14 @@ h1 em {
   margin: 0;
   border-radius: 26px;
   overflow: hidden;
-  border: 2px solid var(--line);
+  border: 1px solid var(--line);
   box-shadow: 0 30px 60px -30px rgba(18, 16, 14, 0.45);
   transform: rotate(-2deg);
   background: #231f20;
 }
 
-.hero-frame img { aspect-ratio: 5 / 3; object-fit: contain; width: 100%; }
+.hero-frame img { aspect-ratio: 5 / 3; object-fit: contain; width: 100%;
+  padding: 1.5rem; }
 
 .sticker {
   position: absolute;
@@ -255,7 +257,7 @@ h1 em {
   font-size: 0.82rem;
   line-height: 1.15;
   padding: 0.65rem 0.8rem;
-  border-radius: 14px; border: 2px solid var(--line);
+  border-radius: 14px; border: 1px solid var(--line);
   transform: rotate(6deg);
   text-align: center;
   box-shadow: 0 10px 24px -12px rgba(0, 0, 0, 0.6);
@@ -302,14 +304,15 @@ h1 em {
 .live-grid figure {
   margin: 0;
   aspect-ratio: 4 / 3;
-  border-radius: 14px; border: 2px solid var(--line);
+  border-radius: 14px; border: 1px solid var(--line);
   overflow: hidden;
-  border: 2px solid var(--line);
+  border: 1px solid var(--line);
   background: var(--surface);
 }
 
 .live-grid img {
   width: 100%;
+  padding: 1rem;
   height: 100%;
   object-fit: cover;
 }
@@ -349,7 +352,7 @@ h2 {
 
 .card {
   background: var(--surface);
-  border: 2px solid var(--line);
+  border: 1px solid var(--line);
   border-radius: var(--radius);
   padding: 1.6rem;
   display: flex;
@@ -519,16 +522,17 @@ h2 {
 .shot {
   position: relative;
   margin: 0;
-  border-radius: 14px; border: 2px solid var(--line);
+  border-radius: 14px; border: 1px solid var(--line);
   overflow: hidden;
   background: #fff;
-  border: 2px solid var(--line);
+  border: 1px solid var(--line);
 }
 
 .shot img {
   aspect-ratio: 1 / 1;
   object-fit: contain;
   width: 100%;
+  padding: 1rem;
   transition: transform 0.5s ease;
 }
 
@@ -554,8 +558,8 @@ h2 {
 .brand-card {
   margin: 0;
   background: #fff;
-  border: 2px solid var(--line);
-  border-radius: 14px; border: 2px solid var(--line);
+  border: 1px solid var(--line);
+  border-radius: 14px; border: 1px solid var(--line);
   overflow: hidden;
 }
 
@@ -563,6 +567,7 @@ h2 {
   aspect-ratio: 1 / 1;
   object-fit: contain;
   width: 100%;
+  padding: 1rem;
   padding: 0.7rem;
   background: #fff;
 }
@@ -583,7 +588,7 @@ h2 {
 
 .hq {
   background: var(--surface);
-  border: 2px solid var(--line);
+  border: 1px solid var(--line);
   border-radius: var(--radius);
   overflow: hidden;
   display: flex;
@@ -625,10 +630,11 @@ h2 {
 .about-photo {
   display: block;
   width: 100%;
+  padding: 1rem;
   aspect-ratio: 4 / 3;
   object-fit: cover;
   border-radius: 22px;
-  border: 2px solid var(--line);
+  border: 1px solid var(--line);
   box-shadow: 0 24px 50px -30px rgba(0, 0, 0, 0.7);
 }
 
