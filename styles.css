@@ -896,10 +896,11 @@ section[id] { scroll-margin-top: 88px; }
 /* EFEITO DE VISUAL "GORDO" / 3D NO TEXTO */
 h1, h2, h3, .kicker, .pack-meta, .price small, .eyebrow {
   text-shadow:
-    3px 3px 0px rgba(0,0,0,0.5),
-   -3px -3px 0px rgba(0,0,0,0.5),
-    3px -3px 0px rgba(0,0,0,0.5),
-   -3px 3px 0px rgba(0,0,0,0.5);
+    1px 1px 0px rgba(0,0,0,0.55),
+   -1px -1px 0px rgba(0,0,0,0.55),
+    1px -1px 0px rgba(0,0,0,0.55),
+   -1px 1px 0px rgba(0,0,0,0.55),
+    0 2px 4px rgba(0,0,0,0.35);
   font-weight: 900;
 }
 
@@ -986,7 +987,7 @@ body, p, .lead, .kicker, .muted, small, .footer-inner a {
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
-  text-shadow: 2px 2px 0px #000, -2px -2px 0px #000;
+  text-shadow: 1px 1px 0px rgba(0,0,0,0.6);
 }
 
 /* NOS HEADINGS DO SITE */
