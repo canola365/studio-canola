@@ -1127,6 +1127,7 @@ h2, h3, .section-head p {
   box-shadow: 0 30px 60px -20px rgba(0, 0, 0, 0.7);
   transform: scale(0.96);
   transition: transform 0.2s ease;
+  cursor: zoom-out;
 }
 
 .lightbox.aberto .lightbox-img { transform: scale(1); }

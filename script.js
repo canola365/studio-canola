@@ -206,7 +206,7 @@ if (ano) ano.textContent = new Date().getFullYear();
   });
 
   box.addEventListener('click', (e) => {
-    if (e.target === box) fechar();
+    if (e.target === box || e.target === img) fechar();
   });
 
   botaoFechar.addEventListener('click', fechar);
