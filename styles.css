@@ -215,6 +215,13 @@ h1 em {
 
 .hero-art { position: relative; }
 
+.hero-logo {
+  display: block;
+  width: clamp(170px, 22vw, 250px);
+  height: auto;
+  margin: 0 0 1.4rem;
+}
+
 .blob {
   position: absolute;
   top: 0;
