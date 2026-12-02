@@ -425,6 +425,10 @@ h2 {
   border: none;
 }
 
+.pack:not(.featured) {
+  border: none;
+}
+
 .pack .tag {
   position: absolute;
   top: -0.7rem;
