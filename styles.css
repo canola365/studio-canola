@@ -903,6 +903,11 @@ h1, h2, h3, .kicker, .pack-meta, .price small, .eyebrow {
     0 0 0 4px rgba(245,197,24,0.2) inset;
 }
 
+/* Remover moldura na area de Quem faz (sobre) */
+.about {
+  box-shadow: none;
+}
+
 /* ENGRAXAR ESTIQUES E ÍCONES */
 .brand-card figcaption, .shot figcaption, .hq-body, .wa-float {
   border-width: 2px !important;
