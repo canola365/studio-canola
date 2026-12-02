@@ -465,6 +465,11 @@ h2 {
   margin-bottom: 0.15rem;
 }
 
+.price small.destaque {
+  color: var(--canola);
+  font-weight: 800;
+}
+
 .pack ul {
   list-style: none;
   padding: 0;
