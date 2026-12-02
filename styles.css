@@ -423,7 +423,6 @@ h2 {
 
 .pack.featured {
   border-color: var(--canola);
-  box-shadow: 0 0 0 3px rgba(245, 197, 24, 0.35);
 }
 
 .pack .tag {
