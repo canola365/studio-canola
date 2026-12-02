@@ -84,13 +84,13 @@ casamentos · 15 anos · festas infantis · confraternizações · formaturas ·
 
 **Pacotes:**
 
-| Pacote | Duração | Pessoas | A partir de | Inclui |
+| Pacote | Duração | Pessoas | Valor | Inclui |
 |---|---|---|---|---|
-| Essencial | 2h | até 20 | R$ 200 | Material, deslocamento em Botucatu, arte em papel, assinada |
-| Completo | 3h | até 30 | R$ 300 | Material, deslocamento em Botucatu, arte em papel, assinada |
-| Evento | 4h | evento completo | R$ 400 | Material, deslocamento na região combinado, arte em papel, assinada |
+| Essencial | 2h | até 20 | R$ 100/hora (R$ 200) | Material, deslocamento em Botucatu, arte em papel, assinada |
+| Completo | 3h | até 30 | R$ 100/hora (R$ 300) | Material, deslocamento em Botucatu, arte em papel, assinada |
+| Evento | até 5h | evento completo | R$ 400 | Material, deslocamento na região combinado, arte em papel, assinada |
 
-> *Valores de referência para eventos em Botucatu. Região e datas de alta temporada sob consulta. Reserva com sinal de 50%.*
+> *Caricatura ao vivo: R$ 100 por hora. Pacote Evento: R$ 400, com duração até 5 horas. Valores de referência para eventos em Botucatu. Região e datas de alta temporada sob consulta. Reserva com sinal de 50%.*
 
 **Texto de apoio:**
 
