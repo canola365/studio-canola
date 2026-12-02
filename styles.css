@@ -422,7 +422,7 @@ h2 {
 }
 
 .pack.featured {
-  border-color: var(--canola);
+  border: none;
 }
 
 .pack .tag {
