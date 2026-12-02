@@ -889,11 +889,9 @@ h1, h2, h3, .kicker, .pack-meta, .price small, .eyebrow {
   padding: 0.9rem 1.5rem !important;
 }
 
-/* ENGEFEITAR SOMBAS PROJETADAS */
+/* Remover moldura/efeito de sobra nas secoes principais */
 .section, .section-alt, .section-deep, .hero, .about, .cta, .footer {
-  box-shadow:
-    0 6px 12px rgba(0,0,0,0.5),
-    0 0 0 3px rgba(245,197,24,0.15) inset;
+  box-shadow: none;
   transition: box-shadow 0.3s ease;
 }
 
