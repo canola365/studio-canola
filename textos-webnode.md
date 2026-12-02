@@ -106,7 +106,7 @@ casamentos · 15 anos · festas infantis · confraternizações · formaturas ·
 >
 > Sou formado em Artes Visuais, caricaturista e ilustrador. Faço caricatura ao vivo em eventos e ilustração sob encomenda — de mascotes de marca a livros infantis.
 >
-> Assinei projetos como **"Descobrindo Botucatu"** (revista em quadrinhos sobre a história da cidade, baseada no livro do historiador Tataré Neto), **"Fabulando"** (feito com crianças do Ensino Fundamental) e **"Urubu Zulu"** (livro ilustrado por encomenda de uma escritora).
+> Assinei projetos como **"Descobrindo Botucatu"** (revista em quadrinhos sobre a história da cidade, baseada no livro do Tatarê Neto, fundador da cidade), **"Fabulando"** (feito com crianças do Ensino Fundamental) e **"Urubu Zulu"** (livro ilustrado por encomenda de uma escritora).
 >
 > **Formação:** Artes Visuais
 > **Projetos editoriais:** Descobrindo Botucatu · Fabulando · Urubu Zulu
