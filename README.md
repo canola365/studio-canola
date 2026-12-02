@@ -121,7 +121,7 @@ Comprima em https://squoosh.app antes de subir (~200–400 KB por foto).
 | WhatsApp | `5514991203420` |
 | Instagram | `instagram.com/studiocanola` |
 | E-mail | `studiocanola.contato@gmail.com` |
-| Preços | `R$ 100/hora`, `R$ 100/hora` e `R$ 400 (evento até 5h)` |
+| Preços | `R$ 100/hora` e `R$ 400 (evento até 5h, até 30 pessoas)` |
 | Cidade/região | `Botucatu` |
 | URL do site | `https://studiocanola.com.br/` (canonical e og:url) |
 
