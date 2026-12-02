@@ -908,6 +908,11 @@ h1, h2, h3, .kicker, .pack-meta, .price small, .eyebrow {
   box-shadow: none;
 }
 
+/* REMover efeito de moldura ao passar o mouse (hover) */
+.section:hover, .about:hover, .cta:hover {
+  box-shadow: none;
+}
+
 /* ENGRAXAR ESTIQUES E ÍCONES */
 .brand-card figcaption, .shot figcaption, .hq-body, .wa-float {
   border-width: 2px !important;
