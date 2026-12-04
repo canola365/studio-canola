@@ -345,12 +345,13 @@ h1 em {
 .kicker-light { color: var(--canola); }
 .kicker-pill {
   display: inline-block;
-  background: var(--canola);
-  color: #0b1a2b;
-  font-size: 0.68rem;
+  background: transparent;
+  border: 2px solid var(--canola);
+  color: var(--canola);
+  font-size: 0.72rem;
   font-weight: 800;
   letter-spacing: 0.08em;
-  padding: 0.18rem 0.5rem;
+  padding: 0.16rem 0.55rem;
   border-radius: 999px;
   margin-right: 0.4rem;
   vertical-align: 0.08em;
