@@ -343,18 +343,21 @@ h1 em {
 }
 
 .kicker-light { color: var(--canola); }
-.kicker-pill {
+.titulo-destaque {
   display: inline-block;
-  background: transparent;
-  border: 2px solid var(--canola);
   color: var(--canola);
-  font-size: 0.72rem;
-  font-weight: 800;
-  letter-spacing: 0.08em;
-  padding: 0.16rem 0.55rem;
-  border-radius: 999px;
-  margin-right: 0.4rem;
-  vertical-align: 0.08em;
+  border: 3px solid var(--canola);
+  border-radius: 16px;
+  padding: 0.12em 0.4em;
+  font-size: clamp(1.9rem, 6vw, 3.4rem);
+  line-height: 1.05;
+  margin-bottom: 0.6rem;
+}
+.section-head .section-sub {
+  color: var(--ink);
+  font-size: clamp(1.05rem, 2.2vw, 1.4rem);
+  font-weight: 600;
+  margin: 0 0 0.9rem;
 }
 
 h2 {
