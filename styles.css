@@ -306,6 +306,24 @@ h1 em {
 .section-alt { background: var(--paper-2); }
 .section-deep { background: var(--deep); }
 
+/* Curso de desenho — fundo azul claro */
+.section-destaque {
+  background: #d9ecff;
+}
+.section-destaque .section-head p {
+  color: #1f4767;
+}
+.section-destaque .section-head .section-sub {
+  color: #0b2a4a;
+}
+.section-destaque .titulo-destaque {
+  color: #0b2a4a;
+  border-color: #f5c518;
+}
+.section-destaque .pack-note {
+  color: #1f4767;
+}
+
 /* ---------- Fotos ao vivo ---------- */
 .live-grid {
   display: grid;
