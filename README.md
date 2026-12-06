@@ -4,7 +4,8 @@ Site estático, sem build. O `index.html` já é o site pronto.
 
 ```
 studio-canola/
-├── index.html          ← a página
+├── index.html          ← a página principal
+├── professores.html    ← página de livros para professores
 ├── styles.css          ← visual
 ├── script.js           ← menu e animações
 ├── assets/             ← imagens (hoje são placeholders .svg)
@@ -69,6 +70,7 @@ https://SEU-USUARIO.github.io/studio-canola/
 ## 3. Editar depois de publicado
 
 ### Pelo computador
+
 Edite `index.html` / `styles.css`, depois:
 
 ```bash
@@ -80,6 +82,7 @@ git push
 O Pages atualiza sozinho em ~1 minuto.
 
 ### Pelo celular (sem instalar nada)
+
 1. Abra o repositório no navegador do celular
 2. Toque em `index.html` → ícone de **lápis**
 3. Faça a alteração → **Commit changes**
@@ -95,15 +98,16 @@ Hoje as imagens em `assets/` são placeholders com "Sua arte aqui".
 1. Salve as fotos como `.jpg` em `assets/` (ex.: `hero.jpg`, `caricatura-01.jpg`).
 2. No `index.html`, troque o `src`:
    ```html
-   <img src="assets/hero.svg" ...>
+   <img src="assets/hero.svg" ... />
    ```
    vira
    ```html
-   <img src="assets/hero.jpg" ...>
+   <img src="assets/hero.jpg" ... />
    ```
 3. Ajuste o `alt` para descrever a foto.
 
 **Prioridade:**
+
 - `hero` → você desenhando ao vivo, com gente em volta (a foto que mais vende)
 - `caricatura-01` a `05` → eventos reais (casamento, 15 anos, infantil, empresa)
 - `caricatura-06` a `09` → digital, pet, ilustração, mascote
@@ -116,14 +120,14 @@ Comprima em https://squoosh.app antes de subir (~200–400 KB por foto).
 
 ## 5. O que editar no HTML
 
-| O que | Procure por |
-|---|---|
-| WhatsApp | `5514991203420` |
-| Instagram | `instagram.com/studiocanola` |
-| E-mail | `studiocanola.contato@gmail.com` |
-| Preços | `R$ 100/hora` e `R$ 400 (evento até 5h, até 30 pessoas)` |
-| Cidade/região | `Botucatu` |
-| URL do site | `https://studiocanola.com.br/` (canonical e og:url) |
+| O que         | Procure por                                              |
+| ------------- | -------------------------------------------------------- |
+| WhatsApp      | `5514991203420`                                          |
+| Instagram     | `instagram.com/studiocanola`                             |
+| E-mail        | `studiocanola.contato@gmail.com`                         |
+| Preços        | `R$ 100/hora` e `R$ 400 (evento até 5h, até 30 pessoas)` |
+| Cidade/região | `Botucatu`                                               |
+| URL do site   | `https://studiocanola.com.br/` (canonical e og:url)      |
 
 ---
 
