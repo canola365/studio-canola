@@ -440,6 +440,10 @@ h2 {
   margin-top: 2rem;
 }
 
+.steps-topics {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
 .step {
   position: relative;
   padding: 1.4rem 1.4rem 1.4rem 3.7rem;
@@ -1413,6 +1417,12 @@ h2, h3, .section-head p {
   }
 
   .steps-4 {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (min-width: 701px) and (max-width: 960px) {
+  .steps-topics {
     grid-template-columns: 1fr 1fr;
   }
 }
