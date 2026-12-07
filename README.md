@@ -5,6 +5,7 @@ Site estático, sem build. O `index.html` já é o site pronto.
 ```
 studio-canola/
 ├── index.html          ← a página principal
+├── curso.html          ← página do curso de desenho
 ├── professores.html    ← página de livros para professores
 ├── styles.css          ← visual
 ├── script.js           ← menu e animações

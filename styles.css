@@ -1312,6 +1312,12 @@ h2, h3, .section-head p {
   text-align: center;
 }
 
+.page-hero-card {
+  justify-self: end;
+  width: 100%;
+  max-width: 340px;
+}
+
 .steps-4 {
   grid-template-columns: repeat(4, minmax(0, 1fr));
 }
@@ -1387,6 +1393,10 @@ h2, h3, .section-head p {
   flex-shrink: 0;
 }
 
+.prof-callout:only-child {
+  margin-top: 0;
+}
+
 @media (max-width: 960px) {
   .page-hero-grid {
     grid-template-columns: 1fr;
@@ -1395,6 +1405,11 @@ h2, h3, .section-head p {
   .page-hero-art {
     justify-self: start;
     max-width: 300px;
+  }
+
+  .page-hero-card {
+    justify-self: start;
+    max-width: 340px;
   }
 
   .steps-4 {
