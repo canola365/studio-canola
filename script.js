@@ -4,14 +4,23 @@ document.documentElement.classList.add('js');
 // Header: sombra ao rolar
 const header = document.querySelector('.site-header');
 const waFloat = document.querySelector('.wa-float');
+const btnTopo = document.querySelector('.topo-btn');
 
 const onScroll = () => {
   header.classList.toggle('scrolled', window.scrollY > 8);
   if (waFloat) waFloat.classList.toggle('show', window.scrollY > window.innerHeight * 0.7);
+  if (btnTopo) btnTopo.classList.toggle('show', window.scrollY > 500);
 };
 
 onScroll();
 window.addEventListener('scroll', onScroll, { passive: true });
+
+// Botao voltar ao topo
+if (btnTopo) {
+  btnTopo.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+}
 
 // Menu mobile
 const nav = document.getElementById('nav');
