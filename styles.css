@@ -192,7 +192,7 @@ h1 {
   letter-spacing: 0.01em;
   margin: 0 0 1.3rem;
   color: var(--canola);
-  border: 3px solid var(--canola);
+  border: 3px solid #0b1a2b;
   border-radius: 16px;
   padding: 0.12em 0.4em;
 }
@@ -322,7 +322,7 @@ h1 em {
 }
 .section-destaque .titulo-destaque {
   color: var(--canola);
-  border-color: var(--canola);
+  border-color: #0b1a2b;
 }
 .section-destaque .pack-note {
   color: #1f4767;
@@ -368,7 +368,7 @@ h1 em {
 .titulo-destaque {
   display: inline-block;
   color: var(--canola);
-  border: 3px solid var(--canola);
+  border: 3px solid #0b1a2b;
   border-radius: 16px;
   padding: 0.12em 0.4em;
   font-size: clamp(1.9rem, 6vw, 3.4rem);
@@ -390,7 +390,7 @@ h2 {
   letter-spacing: -0.03em;
   margin: 0 0 0.8rem;
   color: var(--canola);
-  border: 3px solid var(--canola);
+  border: 3px solid #0b1a2b;
   border-radius: 16px;
   padding: 0.12em 0.4em;
 }
@@ -907,20 +907,23 @@ footer {
   left: 1.1rem;
   bottom: 1.1rem;
   z-index: 60;
-  width: 48px;
-  height: 48px;
-  border: none;
-  border-radius: 50%;
-  background: var(--canola);
+  width: 52px;
+  height: 52px;
+  border: 3px solid #0b1a2b;
+  border-radius: 999px;
+  background-color: var(--canola);
+  background-image: radial-gradient(rgba(11, 26, 43, 0.25) 26%, transparent 27%), radial-gradient(rgba(11, 26, 43, 0.25) 26%, transparent 27%);
+  background-size: 14px 14px;
+  background-position: 0 0, 7px 7px;
   color: #0b1a2b;
   display: grid;
   place-items: center;
   cursor: pointer;
-  box-shadow: 0 12px 28px -10px rgba(0, 0, 0, 0.5);
+  box-shadow: 4px 4px 0 #0b1a2b;
   opacity: 0;
   visibility: hidden;
   transform: scale(0.85);
-  transition: opacity 0.25s, visibility 0.25s, transform 0.2s, background 0.2s;
+  transition: opacity 0.25s, visibility 0.25s, transform 0.2s, background-color 0.2s;
 }
 
 .js .topo-btn {
@@ -935,7 +938,7 @@ footer {
   transform: none;
 }
 
-.topo-btn:hover { background: #e0b30f; }
+.topo-btn:hover { background-color: #e0b30f; }
 
 .topo-btn svg { width: 22px; height: 22px; fill: none; stroke: #0b1a2b; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
 
