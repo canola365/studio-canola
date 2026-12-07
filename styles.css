@@ -913,7 +913,7 @@ footer {
 
 section[id] { scroll-margin-top: 88px; }
 
-@media (max-width: 860px) {
+@media (max-width: 1180px) {
   .menu-btn { display: flex; }
 
   .nav {
